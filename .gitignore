@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+.next/
+out/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+
+# Docker
+postgres_data/
+
+# Logs
+*.log
+npm-debug.log*
+
+# TypeORM
+ormconfig.json
+
+# Next.js
+.next/
+out/
+next-env.d.ts
